@@ -1,0 +1,71 @@
+Introdução à Computação em Nuvem
+
+Computação em nuvem é o modelo de disponibilização de recursos de TI sob demanda, como servidores, armazenamento, banco de dados, redes e softwares, através da internet.
+Em vez de comprar e manter infraestrutura física, as empresas utilizam serviços pagos de acordo com o consumo.
+
+Principais vantagens:
+
+Escalabilidade (aumentar ou reduzir recursos conforme a necessidade).
+
+Redução de custos iniciais.
+
+Alta disponibilidade.
+
+Acesso remoto.
+
+☁️ Tipos de Nuvem
+
+Nuvem Pública
+
+Recursos compartilhados e disponibilizados por provedores (Azure, AWS, Google Cloud).
+
+Mais comum e de menor custo inicial.
+
+Nuvem Privada
+
+Infraestrutura exclusiva para uma organização.
+
+Pode ser hospedada internamente ou em data center terceirizado.
+
+Mais controle e segurança, mas maior custo.
+
+Nuvem Híbrida
+
+Combinação da nuvem pública e privada.
+
+Flexibilidade para manter dados sensíveis em ambiente privado e usar a nuvem pública para escalabilidade.
+
+🔑 Criação de Conta no Azure
+
+Acesse: https://azure.microsoft.com
+.
+
+Clique em Iniciar gratuitamente.
+
+Faça login com uma conta Microsoft (Outlook, Hotmail, etc.).
+
+Preencha dados pessoais e de pagamento (necessário cartão de crédito, mas não há cobrança no período de teste).
+
+Ative o período gratuito (normalmente R$ 200 em créditos por 30 dias).
+
+Após a ativação, você já pode criar recursos como máquinas virtuais, banco de dados e redes.
+
+💰 OPEX vs CAPEX
+
+CAPEX (Capital Expenditure) = Despesa de Capital
+
+Investimento inicial em ativos físicos (servidores, data centers, licenças).
+
+Alto custo no início e depreciação ao longo do tempo.
+
+Exemplo: comprar 10 servidores para a empresa.
+
+OPEX (Operational Expenditure) = Despesa Operacional
+
+Pagamento contínuo por uso de serviços (modelo típico da nuvem).
+
+Custos variáveis e previsíveis, baseados em consumo.
+
+Exemplo: pagar mensalmente pela hospedagem no Azure conforme uso.
+
+➡️ Resumo: A computação em nuvem migra o modelo de CAPEX para OPEX, reduzindo investimentos iniciais e trazendo flexibilidade.
